@@ -1,0 +1,2005 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CYDESART — Independent Game Studio</title>
+<meta name="description" content="CYDESART is an independent game development studio from Azerbaijan. Discover LOST COMETS and our gaming experiences.">
+<meta name="theme-color" content="#080b12">
+<meta property="og:title" content="CYDESART — Independent Game Studio">
+<meta property="og:description" content="Discover LOST COMETS by CYDESART.">
+<meta property="og:type" content="website">
+
+<style>
+:root {
+    color-scheme: dark;
+    --bg: #080b12;
+    --surface: #101622;
+    --text: #f0f4fa;
+    --muted: #a2adbf;
+    --accent: #b7ff75;
+    --line: #263344;
+    --cyan: #79d9f5;
+    --max: 1160px;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 90px;
+}
+
+body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    line-height: 1.6;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+button, select {
+    font: inherit;
+}
+
+button {
+    cursor: pointer;
+}
+
+button:focus-visible,
+a:focus-visible,
+select:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 5px;
+}
+
+.wrap {
+    width: min(var(--max), calc(100% - 48px));
+    margin: auto;
+}
+
+.skip {
+    position: absolute;
+    left: 12px;
+    top: -100px;
+    background: var(--accent);
+    color: #111;
+    padding: 10px;
+    z-index: 100;
+}
+
+.skip:focus {
+    top: 10px;
+}
+
+/* NAVIGATION */
+
+.top {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    background: #080b12ed;
+    border-bottom: 1px solid #ffffff15;
+    backdrop-filter: blur(16px);
+}
+
+.nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    min-height: 74px;
+    gap: 24px;
+}
+
+.brand {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    font-weight: 900;
+    letter-spacing: .12em;
+    font-size: 19px;
+    white-space: nowrap;
+}
+
+.mark {
+    width: 32px;
+    height: 32px;
+    color: var(--accent);
+}
+
+.navlinks {
+    display: flex;
+    align-items: center;
+    gap: 26px;
+    color: var(--muted);
+    font-size: 14px;
+    font-weight: 650;
+}
+
+.navlinks a:hover {
+    color: var(--accent);
+}
+
+.navright {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.language {
+    background: #141b27;
+    color: var(--text);
+    border: 1px solid var(--line);
+    border-radius: 7px;
+    padding: 7px 9px;
+    font-size: 13px;
+}
+
+.menu {
+    display: none;
+    background: none;
+    color: var(--text);
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    padding: 5px 10px;
+    font-size: 20px;
+}
+
+/* HERO SECTION */
+
+.hero {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+    border-bottom: 1px solid var(--line);
+    background: radial-gradient(
+        ellipse at 76% 46%,
+        #163344 0%,
+        #0c1420 34%,
+        #080b12 72%
+    );
+}
+
+.hero .wrap {
+    min-height: 650px;
+    display: grid;
+    grid-template-columns: 1.05fr 1fr;
+    align-items: center;
+    gap: 20px;
+    padding: 72px 0;
+}
+
+.eyebrow {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: var(--accent);
+    font-weight: 750;
+    font-size: 12px;
+    letter-spacing: .16em;
+    text-transform: uppercase;
+}
+
+.dot {
+    width: 7px;
+    height: 7px;
+    background: var(--accent);
+    border-radius: 100%;
+    box-shadow: 0 0 18px #b7ff7570;
+    flex: none;
+}
+
+.hero h1 {
+    font-size: clamp(48px, 7.3vw, 100px);
+    line-height: .98;
+    letter-spacing: -.075em;
+    margin: 25px 0 23px;
+    font-weight: 850;
+}
+
+.hero h1 span {
+    display: block;
+    color: var(--accent);
+}
+
+.lead {
+    font-size: clamp(16px, 2vw, 19px);
+    color: var(--muted);
+    max-width: 490px;
+    margin: 0 0 30px;
+}
+
+.actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    padding: 13px 20px;
+    border-radius: 7px;
+    font-weight: 750;
+    font-size: 14px;
+    border: 1px solid var(--line);
+    transition: transform .2s, background .2s;
+}
+
+.btn:hover {
+    transform: translateY(-2px);
+}
+
+.primary {
+    background: var(--accent);
+    color: #111b0e;
+    border-color: var(--accent);
+}
+
+.secondary {
+    background: #ffffff07;
+    color: var(--text);
+}
+
+.secondary:hover {
+    background: #ffffff12;
+}
+
+.hero-foot {
+    display: flex;
+    gap: 18px;
+    flex-wrap: wrap;
+    color: var(--muted);
+    font-size: 12px;
+    letter-spacing: .06em;
+    margin-top: 37px;
+    text-transform: uppercase;
+}
+
+.hero-foot span + span {
+    border-left: 1px solid var(--line);
+    padding-left: 18px;
+}
+
+.art {
+    position: relative;
+    min-width: 0;
+}
+
+.art svg {
+    display: block;
+    width: 100%;
+    height: auto;
+    overflow: visible;
+}
+
+.artlabel {
+    display: flex;
+    justify-content: space-between;
+    border-top: 1px solid #ffffff28;
+    padding-top: 12px;
+    color: var(--muted);
+    font-size: 11px;
+    letter-spacing: .14em;
+    text-transform: uppercase;
+}
+
+/* GENERAL SECTIONS */
+
+.section {
+    padding: 90px 0;
+    border-bottom: 1px solid var(--line);
+}
+
+.sectionhead {
+    display: flex;
+    justify-content: space-between;
+    align-items: end;
+    gap: 30px;
+    margin-bottom: 32px;
+}
+
+.sectionhead h2,
+.contact h2 {
+    font-size: clamp(34px, 5vw, 58px);
+    letter-spacing: -.055em;
+    line-height: 1.06;
+    margin: 12px 0 0;
+}
+
+.sectionhead p {
+    max-width: 420px;
+    color: var(--muted);
+    margin: 0;
+}
+
+/* GAME SHOWCASE */
+
+.game {
+    display: grid;
+    grid-template-columns: 1fr 1.08fr;
+    border: 1px solid var(--line);
+    border-radius: 15px;
+    background: var(--surface);
+    overflow: hidden;
+}
+
+.gameinfo {
+    padding: clamp(24px, 4vw, 45px);
+    min-width: 0;
+}
+
+.status {
+    display: inline-flex;
+    gap: 8px;
+    align-items: center;
+    font-size: 12px;
+    color: var(--accent);
+    background: #b7ff7510;
+    border: 1px solid #b7ff7530;
+    padding: 6px 10px;
+    border-radius: 4px;
+    font-weight: 700;
+}
+
+.game h3 {
+    font-size: clamp(36px, 5vw, 60px);
+    line-height: 1.02;
+    letter-spacing: -.05em;
+    margin: 20px 0 15px;
+}
+
+.gameinfo p {
+    color: var(--muted);
+    margin: 0 0 23px;
+}
+
+.tags {
+    display: flex;
+    gap: 7px;
+    flex-wrap: wrap;
+    margin: 0 0 25px;
+}
+
+.tag {
+    font-size: 12px;
+    border: 1px solid var(--line);
+    padding: 5px 9px;
+    border-radius: 5px;
+    color: #d4dfed;
+}
+
+.facts {
+    border-top: 1px solid var(--line);
+    padding-top: 17px;
+    margin-bottom: 22px;
+    display: grid;
+    gap: 9px;
+}
+
+.fact {
+    display: flex;
+    justify-content: space-between;
+    gap: 14px;
+    font-size: 13px;
+}
+
+.fact span:first-child {
+    color: var(--muted);
+}
+
+.fact span:last-child {
+    text-align: right;
+}
+
+/* SCREENSHOT GALLERY */
+
+.gallery {
+    padding: 20px;
+    min-width: 0;
+    background: #0a101a;
+    border-left: 1px solid var(--line);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 12px;
+}
+
+.stage {
+    position: relative;
+    display: grid;
+    place-items: center;
+    aspect-ratio: 4/3;
+    overflow: hidden;
+    background: radial-gradient(
+        ellipse at center,
+        #1a2d40,
+        #080b12 72%
+    );
+    border: 1px solid var(--line);
+    border-radius: 9px;
+}
+
+.stage img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    position: absolute;
+    inset: 0;
+    cursor: zoom-in;
+}
+
+.stage img[hidden],
+.fallback[hidden] {
+    display: none;
+}
+
+.fallback {
+    text-align: center;
+    padding: 22px;
+    color: var(--muted);
+    font-size: 13px;
+    max-width: 100%;
+    overflow-wrap: anywhere;
+}
+
+.fallback svg {
+    width: 34px;
+    height: 34px;
+    display: block;
+    margin: 0 auto 12px;
+    color: var(--cyan);
+}
+
+.fallback code {
+    display: block;
+    margin-top: 5px;
+    color: var(--cyan);
+}
+
+.gallerybar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    color: var(--muted);
+    font-size: 12px;
+}
+
+.controls {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.arrow {
+    display: grid;
+    place-items: center;
+    width: 38px;
+    height: 36px;
+    border: 1px solid var(--line);
+    border-radius: 5px;
+    background: #111b28;
+    color: var(--text);
+    font-size: 19px;
+    line-height: 1;
+}
+
+.arrow:hover {
+    border-color: var(--accent);
+    color: var(--accent);
+}
+
+.thumbs {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 8px;
+}
+
+.thumb {
+    height: 65px;
+    position: relative;
+    overflow: hidden;
+    border: 1px solid var(--line);
+    border-radius: 5px;
+    background: #111b28;
+    color: var(--muted);
+    font-size: 12px;
+}
+
+.thumb img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.thumb img[hidden] {
+    display: none;
+}
+
+.thumb[aria-pressed="true"] {
+    border: 2px solid var(--accent);
+    color: var(--accent);
+}
+
+/* STUDIO AND FOUNDERS */
+
+.values {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 13px;
+    margin-top: 26px;
+}
+
+.value,
+.member {
+    border: 1px solid var(--line);
+    background: var(--surface);
+    border-radius: 10px;
+    padding: 25px;
+}
+
+.num {
+    font-size: 12px;
+    color: var(--accent);
+    font-weight: 700;
+    letter-spacing: .12em;
+}
+
+.value h3 {
+    font-size: 19px;
+    margin: 15px 0 7px;
+}
+
+.value p,
+.member p {
+    font-size: 14px;
+    color: var(--muted);
+    margin: 0;
+}
+
+.team {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 14px;
+}
+
+.member {
+    display: flex;
+    gap: 19px;
+    align-items: center;
+}
+
+.avatar {
+    width: 68px;
+    height: 68px;
+    display: grid;
+    place-items: center;
+    border: 1px solid #b7ff7540;
+    color: var(--accent);
+    background: #b7ff750c;
+    border-radius: 12px;
+    font-size: 23px;
+    font-weight: 850;
+    flex: none;
+}
+
+.member:nth-child(2) .avatar {
+    color: var(--cyan);
+    border-color: #79d9f540;
+    background: #79d9f50c;
+}
+
+.member h3 {
+    margin: 0 0 4px;
+    font-size: 22px;
+    letter-spacing: -.025em;
+}
+
+.member .role {
+    color: var(--accent);
+    font-size: 13px;
+    font-weight: 650;
+    margin-bottom: 5px;
+}
+
+.member:nth-child(2) .role {
+    color: var(--cyan);
+}
+
+/* CONTACT */
+
+.contact {
+    padding: 80px 0;
+}
+
+.contactbox {
+    border: 1px solid #b7ff7535;
+    border-radius: 15px;
+    background: radial-gradient(
+        ellipse at 90% 20%,
+        #203b28,
+        #101622 60%
+    );
+    padding: clamp(26px, 5vw, 58px);
+    display: flex;
+    gap: 30px;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.contact p {
+    color: var(--muted);
+    max-width: 530px;
+    margin: 15px 0 0;
+}
+
+.mail {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    align-items: flex-start;
+    min-width: 0;
+}
+
+.mail small {
+    color: var(--muted);
+    overflow-wrap: anywhere;
+}
+
+.copy {
+    border: 0;
+    background: none;
+    color: var(--muted);
+    padding: 0;
+    font-size: 12px;
+    text-decoration: underline;
+}
+
+.copy:hover {
+    color: var(--accent);
+}
+
+/* FOOTER */
+
+footer {
+    border-top: 1px solid var(--line);
+    padding: 28px 0;
+    color: var(--muted);
+    font-size: 12px;
+}
+
+.foot {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    flex-wrap: wrap;
+}
+
+footer .brand {
+    color: var(--text);
+    font-size: 14px;
+}
+
+dialog {
+    max-width: min(95vw, 1100px);
+    max-height: 95vh;
+    padding: 12px;
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    background: #080b12;
+    color: var(--text);
+}
+
+dialog::backdrop {
+    background: #000d;
+}
+
+dialog img {
+    display: block;
+    max-width: 100%;
+    max-height: 80vh;
+    object-fit: contain;
+}
+
+dialog button {
+    display: block;
+    margin: 0 0 9px auto;
+}
+
+.noscript {
+    padding: 10px;
+    color: var(--muted);
+}
+
+.sr {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0,0,0,0);
+    white-space: nowrap;
+    border: 0;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 850px) {
+    .hero .wrap {
+        grid-template-columns: 1fr;
+        min-height: auto;
+        padding: 65px 0 40px;
+        gap: 35px;
+    }
+
+    .art {
+        max-width: 520px;
+        margin: auto;
+        width: 100%;
+    }
+
+    .game {
+        grid-template-columns: 1fr;
+    }
+
+    .gallery {
+        border-left: 0;
+        border-top: 1px solid var(--line);
+    }
+
+    .section {
+        padding: 65px 0;
+    }
+
+    .sectionhead {
+        align-items: start;
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    .navlinks {
+        gap: 16px;
+    }
+
+    .contactbox {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .values {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .value:last-child {
+        grid-column: 1/-1;
+    }
+}
+
+@media (max-width: 620px) {
+    .wrap {
+        width: calc(100% - 32px);
+    }
+
+    .nav {
+        min-height: 64px;
+        gap: 8px;
+    }
+
+    .brand {
+        font-size: 16px;
+        gap: 7px;
+    }
+
+    .mark {
+        width: 27px;
+        height: 27px;
+    }
+
+    .menu {
+        display: block;
+    }
+
+    .navlinks {
+        display: none;
+        position: absolute;
+        top: 64px;
+        left: 0;
+        right: 0;
+        background: #101622;
+        border-bottom: 1px solid var(--line);
+        padding: 18px 22px;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 0;
+    }
+
+    .navlinks.open {
+        display: flex;
+    }
+
+    .navlinks a {
+        padding: 11px 0;
+    }
+
+    .hero h1 {
+        font-size: clamp(47px, 12vw, 74px);
+    }
+
+    .hero .wrap {
+        padding-top: 48px;
+    }
+
+    .hero-foot {
+        gap: 10px;
+        font-size: 11px;
+    }
+
+    .hero-foot span + span {
+        padding-left: 10px;
+    }
+
+    .values,
+    .team {
+        grid-template-columns: 1fr;
+    }
+
+    .value:last-child {
+        grid-column: auto;
+    }
+
+    .member {
+        padding: 19px;
+        gap: 14px;
+    }
+
+    .avatar {
+        width: 57px;
+        height: 57px;
+    }
+
+    .member h3 {
+        font-size: 19px;
+    }
+
+    .gallery {
+        padding: 12px;
+    }
+
+    .thumb {
+        height: 55px;
+    }
+
+    .contact {
+        padding: 50px 0;
+    }
+
+    .fact {
+        font-size: 12px;
+    }
+
+    .section {
+        padding: 55px 0;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+
+    *, *::before, *::after {
+        animation: none !important;
+        transition: none !important;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<a class="skip" href="#main">Skip to content</a>
+
+<!-- NAVIGATION -->
+
+<header class="top">
+    <div class="wrap nav">
+
+        <a class="brand" href="#home" aria-label="CYDESART home">
+
+            <svg class="mark" viewBox="0 0 36 36" fill="none" aria-hidden="true">
+                <path d="M28 7H13L4 18l9 11h15l-7-7h-5l-3-4 3-4h5z" fill="currentColor"/>
+                <path d="m25 16 7-5v14l-7-5z" fill="currentColor"/>
+            </svg>
+
+            CYDESART
+        </a>
+
+        <nav class="navlinks" id="nav">
+            <a href="#games" data-i="navGames">Games</a>
+            <a href="#studio" data-i="navStudio">Studio</a>
+            <a href="#team" data-i="navTeam">Founders</a>
+            <a href="#contact" data-i="navContact">Contact</a>
+        </nav>
+
+        <div class="navright">
+            <select class="language" id="lang" aria-label="Language">
+                <option value="en">EN</option>
+                <option value="az">AZ</option>
+                <option value="tr">TR</option>
+                <option value="de">DE</option>
+            </select>
+
+            <button class="menu" id="menu"
+                aria-label="Menu"
+                aria-controls="nav"
+                aria-expanded="false">☰</button>
+        </div>
+
+    </div>
+</header>
+
+<main id="main">
+
+<!-- HERO -->
+
+<section class="hero" id="home">
+
+    <div class="wrap">
+
+        <div>
+
+            <div class="eyebrow">
+                <span class="dot"></span>
+                <span data-i="heroLabel">
+                    Independent game studio / Azerbaijan
+                </span>
+            </div>
+
+            <h1>
+                <span style="color:inherit" data-i="hero1">Small studio.</span>
+                <span data-i="hero2">Big worlds.</span>
+            </h1>
+
+            <p class="lead" data-i="heroDesc">
+                We create focused arcade experiences built around responsive
+                gameplay, striking worlds and the thrill of trying one more time.
+            </p>
+
+            <div class="actions">
+                <a href="#games" class="btn primary">
+                    <span data-i="explore">Explore our game</span> ↗
+                </a>
+
+                <a href="#contact" class="btn secondary" data-i="getInTouch">
+                    Get in touch
+                </a>
+            </div>
+
+            <div class="hero-foot">
+                <span data-i="indie">Independent development</span>
+                <span data-i="since">Established 2026</span>
+            </div>
+
+        </div>
+
+        <div class="art">
+
+            <svg viewBox="0 0 520 470"
+                role="img"
+                aria-label="Abstract spacecraft illustration"
+                xmlns="http://www.w3.org/2000/svg">
+
+                <defs>
+
+                    <radialGradient id="planet" cx=".28" cy=".28" r=".8">
+                        <stop stop-color="#447b88"/>
+                        <stop offset=".43" stop-color="#1b3447"/>
+                        <stop offset="1" stop-color="#090f1a"/>
+                    </radialGradient>
+
+                    <linearGradient id="ship" x1="0" x2="1" y1="0" y2="1">
+                        <stop stop-color="#f5f9ff"/>
+                        <stop offset="1" stop-color="#537789"/>
+                    </linearGradient>
+
+                    <linearGradient id="trail">
+                        <stop stop-color="#b7ff75" stop-opacity="0"/>
+                        <stop offset="1" stop-color="#b7ff75"/>
+                    </linearGradient>
+
+                    <pattern id="grid"
+                        width="32" height="32"
+                        patternUnits="userSpaceOnUse">
+                        <path d="M32 0H0V32" fill="none"
+                            stroke="#7ad7f5" stroke-opacity=".08"/>
+                    </pattern>
+
+                </defs>
+
+                <rect x="1" y="1" width="518" height="468" rx="13"
+                    fill="url(#grid)" stroke="#385163"
+                    stroke-dasharray="3 8"/>
+
+                <g fill="#a2e7ff" opacity=".75">
+                    <circle cx="45" cy="65" r="1.5"/>
+                    <circle cx="110" cy="145" r="1"/>
+                    <circle cx="480" cy="62" r="2"/>
+                    <circle cx="410" cy="124" r="1"/>
+                    <circle cx="470" cy="310" r="1.5"/>
+                    <circle cx="100" cy="385" r="2"/>
+                    <circle cx="32" cy="270" r="1"/>
+                    <circle cx="380" cy="408" r="1.2"/>
+                    <circle cx="250" cy="40" r="1.4"/>
+                </g>
+
+                <circle cx="275" cy="220" r="150"
+                    fill="url(#planet)"
+                    stroke="#608e9d" stroke-opacity=".5"/>
+
+                <circle cx="275" cy="220" r="171"
+                    fill="none" stroke="#7ad7f5"
+                    stroke-opacity=".18" stroke-dasharray="3 7"/>
+
+                <circle cx="275" cy="220" r="193"
+                    fill="none" stroke="#7ad7f5"
+                    stroke-opacity=".12"/>
+
+                <ellipse cx="275" cy="220" rx="223" ry="74"
+                    transform="rotate(-35 275 220)"
+                    fill="none" stroke="#7ad7f5"
+                    stroke-opacity=".4"/>
+
+                <path d="M50 420 230 245M82 439 242 275"
+                    stroke="url(#trail)" stroke-width="2"/>
+
+                <g transform="translate(265 225) rotate(45)">
+
+                    <path d="M0 51-12 83 0 73 12 83Z"
+                        fill="#b7ff75"/>
+
+                    <path d="M0-91 35 10 63 51 20 34 0 52-20 34-63 51-35 10Z"
+                        fill="url(#ship)" stroke="#e1f4ff"
+                        stroke-width="1.4"/>
+
+                    <path d="M0-91 0 52 20 34 35 10Z"
+                        fill="#7796a5"/>
+
+                    <path d="M0-53 13-8 0 8-13-8Z"
+                        fill="#112b3d" stroke="#b7ff75"/>
+
+                    <path d="m-35 10-12 25 21-9M35 10l12 25-21-9"
+                        stroke="#b7ff75" stroke-width="2" fill="none"/>
+
+                </g>
+
+                <g stroke="#b7ff75" fill="none" opacity=".7">
+                    <path d="M24 53V24h29M467 24h29v29M24 417v29h29M467 446h29v-29"/>
+                    <circle cx="448" cy="108" r="4"/>
+                    <path d="M444 108h8m-4-4v8"/>
+                </g>
+
+            </svg>
+
+            <div class="artlabel">
+                <span>CYD / 001</span>
+                <span data-i="artLabel">Concept artwork · Lost Comets</span>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- LOST COMETS -->
+
+<section class="section" id="games">
+
+    <div class="wrap">
+
+        <div class="sectionhead">
+            <div>
+                <div class="eyebrow">
+                    01 / <span data-i="navGames">Games</span>
+                </div>
+
+                <h2 data-i="gameHeading">Our first mission.</h2>
+            </div>
+
+            <p data-i="gameIntro">
+                An arcade survival experience set in deep space.
+                Discover our current project.
+            </p>
+        </div>
+
+        <article class="game">
+
+            <div class="gameinfo">
+
+                <span class="status">
+                    <span class="dot"></span>
+                    <span data-i="testing">Android testing phase</span>
+                </span>
+
+                <h3>LOST<br>COMETS</h3>
+
+                <p data-i="gameDesc">
+                    Pilot your spacecraft through meteor showers,
+                    collect energy crystals and chase your best score
+                    as the challenge intensifies.
+                </p>
+
+                <div class="tags">
+                    <span class="tag" data-i="arcade">2D arcade</span>
+                    <span class="tag" data-i="survival">Endless survival</span>
+                    <span class="tag">Android</span>
+                </div>
+
+                <div class="facts">
+
+                    <div class="fact">
+                        <span data-i="platform">Platform</span>
+                        <span>Android</span>
+                    </div>
+
+                    <div class="fact">
+                        <span data-i="engine">Game engine</span>
+                        <span>Godot</span>
+                    </div>
+
+                    <div class="fact">
+                        <span data-i="languages">Game languages</span>
+                        <span>AZ · EN · TR · DE</span>
+                    </div>
+
+                </div>
+
+                <a class="btn primary"
+                   href="mailto:cydesartofficial@gmail.com?subject=Lost%20Comets%20Testing">
+                    <span data-i="testInquiry">Testing inquiries</span> ↗
+                </a>
+
+            </div>
+
+            <!-- GAME SCREENSHOTS -->
+
+            <div class="gallery" aria-label="Game screenshots">
+
+                <div class="stage" id="stage">
+
+                    <img id="mainImage"
+                        src="./screen1.png"
+                        alt="Lost Comets — screenshot 1"
+                        hidden>
+
+                    <div class="fallback" id="fallback">
+
+                        <svg viewBox="0 0 24 24"
+                            fill="none"
+                            stroke="currentColor"
+                            stroke-width="1.4">
+
+                            <rect x="3" y="3" width="18" height="18" rx="3"/>
+                            <circle cx="8" cy="8" r="2"/>
+                            <path d="m3 17 6-5 4 4 3-3 5 5"/>
+
+                        </svg>
+
+                        <span id="fallbackText" data-i="imageLoading">
+                            Loading screenshot…
+                        </span>
+
+                        <code id="filename">screen1.png</code>
+
+                    </div>
+
+                </div>
+
+                <div class="gallerybar">
+
+                    <span data-i="screenshots">Game screenshots</span>
+
+                    <div class="controls">
+
+                        <button class="arrow" id="prev"
+                            aria-label="Previous screenshot">‹</button>
+
+                        <span id="counter" aria-live="polite">
+                            01 / 03
+                        </span>
+
+                        <button class="arrow" id="next"
+                            aria-label="Next screenshot">›</button>
+
+                    </div>
+
+                </div>
+
+                <div class="thumbs">
+
+                    <button class="thumb"
+                        data-slide="0"
+                        aria-label="Screenshot 1"
+                        aria-pressed="true">
+                        01
+                        <img src="./screen1.png" alt="" hidden>
+                    </button>
+
+                    <button class="thumb"
+                        data-slide="1"
+                        aria-label="Screenshot 2"
+                        aria-pressed="false">
+                        02
+                        <img src="./screen2.png" alt="" hidden>
+                    </button>
+
+                    <button class="thumb"
+                        data-slide="2"
+                        aria-label="Screenshot 3"
+                        aria-pressed="false">
+                        03
+                        <img src="./screen3.png" alt="" hidden>
+                    </button>
+
+                </div>
+
+                <noscript>
+                    <p class="noscript">
+                        <a href="./screen1.png">Screenshot 1</a> ·
+                        <a href="./screen2.png">Screenshot 2</a> ·
+                        <a href="./screen3.png">Screenshot 3</a>
+                    </p>
+                </noscript>
+
+            </div>
+
+        </article>
+
+    </div>
+
+</section>
+
+<!-- ABOUT STUDIO -->
+
+<section class="section" id="studio">
+
+    <div class="wrap">
+
+        <div class="sectionhead">
+
+            <div>
+                <div class="eyebrow">
+                    02 / <span data-i="navStudio">Studio</span>
+                </div>
+
+                <h2 data-i="studioHeading">Built to play.</h2>
+            </div>
+
+            <p data-i="studioDesc">
+                Founded in Azerbaijan in 2026 by Hüseyn Əliyev and
+                Sabir İbrahimov, CYDESART is an independent studio
+                focused on accessible, replayable games and thoughtful design.
+            </p>
+
+        </div>
+
+        <div class="values">
+
+            <article class="value">
+                <span class="num">01 — GAMEPLAY</span>
+                <h3 data-i="value1">Gameplay first</h3>
+                <p data-i="value1Desc">
+                    Clear controls, meaningful challenges and mechanics
+                    that reward practice.
+                </p>
+            </article>
+
+            <article class="value">
+                <span class="num">02 — DESIGN</span>
+                <h3 data-i="value2">Distinct identity</h3>
+                <p data-i="value2Desc">
+                    Cohesive visuals and atmosphere that give each
+                    game its own character.
+                </p>
+            </article>
+
+            <article class="value">
+                <span class="num">03 — COMMUNITY</span>
+                <h3 data-i="value3">Open to feedback</h3>
+                <p data-i="value3Desc">
+                    We value testing, iteration and constructive
+                    feedback from players.
+                </p>
+            </article>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- CO-FOUNDERS -->
+
+<section class="section" id="team">
+
+    <div class="wrap">
+
+        <div class="sectionhead">
+
+            <div>
+
+                <div class="eyebrow">
+                    03 / <span data-i="navTeam">Founders</span>
+                </div>
+
+                <h2 data-i="teamHeading">Behind CYDESART.</h2>
+
+            </div>
+
+            <p data-i="teamDesc">
+                Meet the two co-founders behind CYDESART
+                and our independent game development journey.
+            </p>
+
+        </div>
+
+        <div class="team">
+
+            <article class="member">
+
+                <div class="avatar" aria-hidden="true">HƏ</div>
+
+                <div>
+                    <h3>Hüseyn Əliyev</h3>
+                    <p class="role" data-i="founder">Co-Founder</p>
+                    <p>CYDESART</p>
+                </div>
+
+            </article>
+
+            <article class="member">
+
+                <div class="avatar" aria-hidden="true">Sİ</div>
+
+                <div>
+                    <h3>Sabir İbrahimov</h3>
+                    <p class="role" data-i="founder">Co-Founder</p>
+                    <p>CYDESART</p>
+                </div>
+
+            </article>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- CONTACT -->
+
+<section class="contact" id="contact">
+
+    <div class="wrap contactbox">
+
+        <div>
+
+            <div class="eyebrow">
+                04 / <span data-i="navContact">Contact</span>
+            </div>
+
+            <h2 data-i="contactHeading">Let's build something.</h2>
+
+            <p data-i="contactDesc">
+                For game testing, publishing, partnerships,
+                collaboration or feedback, get in touch with CYDESART.
+            </p>
+
+        </div>
+
+        <div class="mail">
+
+            <a class="btn primary"
+               href="mailto:cydesartofficial@gmail.com">
+                <span data-i="emailUs">Email the studio</span> ↗
+            </a>
+
+            <small>cydesartofficial@gmail.com</small>
+
+            <button id="copy" class="copy" data-i="copy">
+                Copy email address
+            </button>
+
+            <span class="sr" id="copyStatus" aria-live="polite"></span>
+
+        </div>
+
+    </div>
+
+</section>
+
+</main>
+
+<!-- FOOTER -->
+
+<footer>
+
+    <div class="wrap foot">
+
+        <a href="#home" class="brand">CYDESART</a>
+
+        <span>
+            © 2026 CYDESART.
+            <span data-i="rights">All rights reserved.</span>
+        </span>
+
+        <a href="#home" data-i="backTop">Back to top ↑</a>
+
+    </div>
+
+</footer>
+
+<!-- FULLSCREEN IMAGE VIEWER -->
+
+<dialog id="zoom">
+    <button class="arrow" id="closeZoom" aria-label="Close">×</button>
+    <img id="zoomImage" alt="">
+</dialog>
+
+<script>
+
+/* TRANSLATIONS */
+
+const translations = {
+
+    en: {
+        navGames: "Games",
+        navStudio: "Studio",
+        navTeam: "Founders",
+        navContact: "Contact",
+
+        heroLabel: "Independent game studio / Azerbaijan",
+        hero1: "Small studio.",
+        hero2: "Big worlds.",
+        heroDesc: "We create focused arcade experiences built around responsive gameplay, striking worlds and the thrill of trying one more time.",
+
+        explore: "Explore our game",
+        getInTouch: "Get in touch",
+        indie: "Independent development",
+        since: "Established 2026",
+        artLabel: "Concept artwork · Lost Comets",
+
+        gameHeading: "Our first mission.",
+        gameIntro: "An arcade survival experience set in deep space. Discover our current project.",
+        testing: "Android testing phase",
+        gameDesc: "Pilot your spacecraft through meteor showers, collect energy crystals and chase your best score as the challenge intensifies.",
+
+        arcade: "2D arcade",
+        survival: "Endless survival",
+        platform: "Platform",
+        engine: "Game engine",
+        languages: "Game languages",
+        testInquiry: "Testing inquiries",
+
+        imageLoading: "Loading screenshot…",
+        imageMissing: "Screenshot unavailable",
+        screenshots: "Game screenshots",
+
+        studioHeading: "Built to play.",
+        studioDesc: "Founded in Azerbaijan in 2026 by Hüseyn Əliyev and Sabir İbrahimov, CYDESART is an independent studio focused on accessible, replayable games and thoughtful design.",
+
+        value1: "Gameplay first",
+        value1Desc: "Clear controls, meaningful challenges and mechanics that reward practice.",
+
+        value2: "Distinct identity",
+        value2Desc: "Cohesive visuals and atmosphere that give each game its own character.",
+
+        value3: "Open to feedback",
+        value3Desc: "We value testing, iteration and constructive feedback from players.",
+
+        teamHeading: "Behind CYDESART.",
+        teamDesc: "Meet the two co-founders behind CYDESART and our independent game development journey.",
+        founder: "Co-Founder",
+
+        contactHeading: "Let's build something.",
+        contactDesc: "For game testing, publishing, partnerships, collaboration or feedback, get in touch with CYDESART.",
+
+        emailUs: "Email the studio",
+        copy: "Copy email address",
+        rights: "All rights reserved.",
+        backTop: "Back to top ↑",
+
+        copied: "Email copied",
+        copyFailed: "Could not copy. Please select the email address.",
+
+        prevLabel: "Previous screenshot",
+        nextLabel: "Next screenshot",
+        closeLabel: "Close",
+        menuLabel: "Menu"
+    },
+
+    az: {
+        navGames: "Oyunlar",
+        navStudio: "Studiya",
+        navTeam: "Təsisçilər",
+        navContact: "Əlaqə",
+
+        heroLabel: "Müstəqil oyun studiyası / Azərbaycan",
+        hero1: "Kiçik studiya.",
+        hero2: "Böyük dünyalar.",
+        heroDesc: "Dəqiq idarəetmə, fərqli dünyalar və bir daha oynamaq həvəsi yaradan arkada oyunları hazırlayırıq.",
+
+        explore: "Oyunumuzu kəşf et",
+        getInTouch: "Bizimlə əlaqə",
+        indie: "Müstəqil oyun inkişafı",
+        since: "2026-cı ildə yaradılıb",
+        artLabel: "Konsept illüstrasiyası · Lost Comets",
+
+        gameHeading: "İlk missiyamız.",
+        gameIntro: "Dərin kosmosda arkada sağqalma təcrübəsi. Hazırkı layihəmizi kəşf et.",
+        testing: "Android test mərhələsi",
+        gameDesc: "Kosmik gəmini meteor yağışından keçir, enerji kristallarını topla və çətinlik artdıqca rekordunu yenilə.",
+
+        arcade: "2D arkada",
+        survival: "Sonsuz sağqalma",
+        platform: "Platforma",
+        engine: "Oyun mühərriki",
+        languages: "Oyun dilləri",
+        testInquiry: "Test üçün müraciət",
+
+        imageLoading: "Şəkil yüklənir…",
+        imageMissing: "Şəkil açılmadı",
+        screenshots: "Oyundan görüntülər",
+
+        studioHeading: "Oynamaq üçün yaradılıb.",
+        studioDesc: "2026-cı ildə Azərbaycanda Hüseyn Əliyev və Sabir İbrahimov tərəfindən yaradılan CYDESART əlçatan, təkrar oynanıla bilən oyunlara və düşünülmüş dizayna fokuslanan müstəqil studiyadır.",
+
+        value1: "Oynanış ön planda",
+        value1Desc: "Aydın idarəetmə, mənalı çətinliklər və bacarıqları inkişaf etdirən oyun mexanikaları.",
+
+        value2: "Fərqli üslub",
+        value2Desc: "Hər oyuna öz xarakterini verən uyğun vizuallar və atmosfer.",
+
+        value3: "Rəylərə açığıq",
+        value3Desc: "Testlərə, davamlı təkmilləşdirməyə və oyunçuların konstruktiv rəylərinə dəyər veririk.",
+
+        teamHeading: "CYDESART-ın təsisçiləri.",
+        teamDesc: "CYDESART-ı yaradan və müstəqil oyun inkişafı yoluna başlayan iki həmtəsisçi ilə tanış olun.",
+        founder: "Həmtəsisçi",
+
+        contactHeading: "Birlikdə nəsə yaradaq.",
+        contactDesc: "Oyun testləri, nəşr, tərəfdaşlıq, əməkdaşlıq və rəylər üçün CYDESART ilə əlaqə saxlayın.",
+
+        emailUs: "Studiyaya yaz",
+        copy: "E-poçt ünvanını kopyala",
+        rights: "Bütün hüquqlar qorunur.",
+        backTop: "Yuxarı qayıt ↑",
+
+        copied: "E-poçt kopyalandı",
+        copyFailed: "Kopyalanmadı. Ünvanı seçib kopyalayın.",
+
+        prevLabel: "Əvvəlki şəkil",
+        nextLabel: "Növbəti şəkil",
+        closeLabel: "Bağla",
+        menuLabel: "Menyu"
+    },
+
+    tr: {
+        navGames: "Oyunlar",
+        navStudio: "Stüdyo",
+        navTeam: "Kurucular",
+        navContact: "İletişim",
+
+        heroLabel: "Bağımsız oyun stüdyosu / Azerbaycan",
+        hero1: "Küçük stüdyo.",
+        hero2: "Büyük dünyalar.",
+        heroDesc: "Akıcı kontroller, etkileyici dünyalar ve yeniden oynama isteği uyandıran arcade oyunları geliştiriyoruz.",
+
+        explore: "Oyunumuzu keşfet",
+        getInTouch: "Bize ulaşın",
+        indie: "Bağımsız oyun geliştirme",
+        since: "2026 yılında kuruldu",
+        artLabel: "Konsept çizimi · Lost Comets",
+
+        gameHeading: "İlk görevimiz.",
+        gameIntro: "Derin uzayda arcade hayatta kalma deneyimi. Güncel projemizi keşfet.",
+        testing: "Android test aşaması",
+        gameDesc: "Uzay gemini meteor yağmurundan geçir, enerji kristallerini topla ve zorluk arttıkça rekorunu kır.",
+
+        arcade: "2D arcade",
+        survival: "Sonsuz hayatta kalma",
+        platform: "Platform",
+        engine: "Oyun motoru",
+        languages: "Oyun dilleri",
+        testInquiry: "Test başvurusu",
+
+        imageLoading: "Görsel yükleniyor…",
+        imageMissing: "Görsel açılamadı",
+        screenshots: "Oyun ekran görüntüleri",
+
+        studioHeading: "Oynamak için tasarlandı.",
+        studioDesc: "2026 yılında Azerbaycan'da Hüseyn Əliyev ve Sabir İbrahimov tarafından kurulan CYDESART, erişilebilir ve tekrar oynanabilir oyunlara odaklanan bağımsız bir oyun stüdyosudur.",
+
+        value1: "Önce oynanış",
+        value1Desc: "Net kontroller, anlamlı zorluklar ve pratiği ödüllendiren mekanikler.",
+
+        value2: "Özgün kimlik",
+        value2Desc: "Her oyuna kendi karakterini veren tutarlı görseller ve atmosfer.",
+
+        value3: "Geri bildirime açığız",
+        value3Desc: "Testlere, iyileştirmelere ve oyuncuların yapıcı geri bildirimlerine değer veriyoruz.",
+
+        teamHeading: "CYDESART'ın kurucuları.",
+        teamDesc: "CYDESART'ın bağımsız oyun geliştirme yolculuğunu başlatan iki kurucu ortakla tanışın.",
+        founder: "Kurucu Ortak",
+
+        contactHeading: "Birlikte bir şeyler üretelim.",
+        contactDesc: "Oyun testleri, yayıncılık, iş birliği, ortaklık ve geri bildirim için CYDESART ile iletişime geçin.",
+
+        emailUs: "Stüdyoya yaz",
+        copy: "E-posta adresini kopyala",
+        rights: "Tüm hakları saklıdır.",
+        backTop: "Başa dön ↑",
+
+        copied: "E-posta kopyalandı",
+        copyFailed: "Kopyalanamadı. Adresi seçip kopyalayın.",
+
+        prevLabel: "Önceki görsel",
+        nextLabel: "Sonraki görsel",
+        closeLabel: "Kapat",
+        menuLabel: "Menü"
+    },
+
+    de: {
+        navGames: "Spiele",
+        navStudio: "Studio",
+        navTeam: "Gründer",
+        navContact: "Kontakt",
+
+        heroLabel: "Unabhängiges Spielestudio / Aserbaidschan",
+        hero1: "Kleines Studio.",
+        hero2: "Große Welten.",
+        heroDesc: "Wir entwickeln Arcade-Spiele mit präziser Steuerung, eindrucksvollen Welten und Lust auf eine weitere Runde.",
+
+        explore: "Unser Spiel entdecken",
+        getInTouch: "Kontakt aufnehmen",
+        indie: "Unabhängige Entwicklung",
+        since: "Gegründet 2026",
+        artLabel: "Konzeptgrafik · Lost Comets",
+
+        gameHeading: "Unsere erste Mission.",
+        gameIntro: "Arcade-Survival in den Tiefen des Alls. Entdecke unser aktuelles Projekt.",
+        testing: "Android-Testphase",
+        gameDesc: "Steuere dein Raumschiff durch Meteorschauer, sammle Energiekristalle und jage deinen Highscore bei steigender Schwierigkeit.",
+
+        arcade: "2D-Arcade",
+        survival: "Endlos-Survival",
+        platform: "Plattform",
+        engine: "Spiel-Engine",
+        languages: "Spielsprachen",
+        testInquiry: "Testanfragen",
+
+        imageLoading: "Bild wird geladen…",
+        imageMissing: "Bild nicht verfügbar",
+        screenshots: "Spiel-Screenshots",
+
+        studioHeading: "Zum Spielen gemacht.",
+        studioDesc: "CYDESART wurde 2026 in Aserbaidschan von Hüseyn Əliyev und Sabir İbrahimov gegründet und entwickelt zugängliche Spiele mit Wiederspielwert und durchdachtem Design.",
+
+        value1: "Gameplay zuerst",
+        value1Desc: "Klare Steuerung, sinnvolle Herausforderungen und Mechaniken, die Übung belohnen.",
+
+        value2: "Eigene Identität",
+        value2Desc: "Stimmige Grafik und Atmosphäre, die jedem Spiel Charakter verleihen.",
+
+        value3: "Offen für Feedback",
+        value3Desc: "Wir schätzen Tests, Verbesserungen und konstruktives Spielerfeedback.",
+
+        teamHeading: "Die Gründer von CYDESART.",
+        teamDesc: "Lerne die beiden Mitgründer unseres unabhängigen Spielestudios kennen.",
+        founder: "Mitgründer",
+
+        contactHeading: "Gemeinsam etwas erschaffen.",
+        contactDesc: "Kontaktiere CYDESART für Spieletests, Publishing, Partnerschaften, Zusammenarbeit oder Feedback.",
+
+        emailUs: "E-Mail ans Studio",
+        copy: "E-Mail-Adresse kopieren",
+        rights: "Alle Rechte vorbehalten.",
+        backTop: "Nach oben ↑",
+
+        copied: "E-Mail kopiert",
+        copyFailed: "Kopieren fehlgeschlagen. Bitte Adresse auswählen.",
+
+        prevLabel: "Vorheriges Bild",
+        nextLabel: "Nächstes Bild",
+        closeLabel: "Schließen",
+        menuLabel: "Menü"
+    }
+};
+
+/* APPLICATION SETTINGS */
+
+const $ = id => document.getElementById(id);
+
+const files = [
+    "screen1.png",
+    "screen2.png",
+    "screen3.png"
+];
+
+let current = 0;
+let lang = "en";
+let state = "imageLoading";
+let loaded = false;
+let request = 0;
+
+/* LANGUAGE SWITCHER */
+
+function tr(key) {
+    return translations[lang][key]
+        || translations.en[key]
+        || key;
+}
+
+function setLang(value) {
+
+    lang = Object.prototype.hasOwnProperty.call(translations, value)
+        ? value : "en";
+
+    document.documentElement.lang = lang;
+
+    $("lang").value = lang;
+
+    document.querySelectorAll("[data-i]").forEach(element => {
+        element.textContent = tr(element.dataset.i);
+    });
+
+    $("fallbackText").textContent = tr(state);
+
+    const labels = [
+        ["prev", "prevLabel"],
+        ["next", "nextLabel"],
+        ["closeZoom", "closeLabel"],
+        ["menu", "menuLabel"]
+    ];
+
+    labels.forEach(([id, key]) => {
+        $(id).setAttribute("aria-label", tr(key));
+    });
+
+    try {
+        localStorage.setItem("cydesartLang", lang);
+    } catch (error) {}
+}
+
+$("lang").addEventListener("change", event => {
+    setLang(event.target.value);
+});
+
+try {
+    setLang(localStorage.getItem("cydesartLang") || "en");
+} catch (error) {
+    setLang("en");
+}
+
+/* MOBILE MENU */
+
+function setMenu(open) {
+
+    $("nav").classList.toggle("open", open);
+
+    $("menu").setAttribute(
+        "aria-expanded",
+        String(open)
+    );
+
+    $("menu").textContent = open ? "×" : "☰";
+}
+
+$("menu").addEventListener("click", () => {
+
+    setMenu(
+        !$("nav").classList.contains("open")
+    );
+
+});
+
+document.querySelectorAll("#nav a").forEach(link => {
+
+    link.addEventListener("click", () => {
+        setMenu(false);
+    });
+
+});
+
+/* IMAGE GALLERY */
+
+function setState(key) {
+    state = key;
+    $("fallbackText").textContent = tr(key);
+}
+
+function showSlide(index) {
+
+    current = (index + files.length) % files.length;
+
+    const id = ++request;
+
+    loaded = false;
+
+    const file = files[current];
+
+    $("counter").textContent =
+        String(current + 1).padStart(2, "0")
+        + " / "
+        + String(files.length).padStart(2, "0");
+
+    $("filename").textContent = file;
+
+    $("mainImage").hidden = true;
+    $("fallback").hidden = false;
+
+    setState("imageLoading");
+
+    document.querySelectorAll(".thumb").forEach((button, number) => {
+
+        button.setAttribute(
+            "aria-pressed",
+            String(number === current)
+        );
+
+    });
+
+    const image = new Image();
+
+    image.onload = () => {
+
+        if (id !== request) return;
+
+        loaded = true;
+
+        $("mainImage").src = image.src;
+
+        $("mainImage").alt =
+            "Lost Comets — screenshot " + (current + 1);
+
+        $("mainImage").hidden = false;
+
+        $("fallback").hidden = true;
+
+    };
+
+    image.onerror = () => {
+
+        if (id !== request) return;
+
+        setState("imageMissing");
+
+    };
+
+    image.src = "./" + file;
+}
+
+$("prev").addEventListener("click", () => {
+    showSlide(current - 1);
+});
+
+$("next").addEventListener("click", () => {
+    showSlide(current + 1);
+});
+
+document.querySelectorAll(".thumb").forEach(button => {
+
+    button.addEventListener("click", () => {
+
+        showSlide(
+            Number(button.dataset.slide)
+        );
+
+    });
+
+    const image = button.querySelector("img");
+
+    const update = () => {
+        image.hidden = !(image.complete && image.naturalWidth > 0);
+    };
+
+    image.addEventListener("load", update);
+    image.addEventListener("error", update);
+
+    update();
+
+});
+
+/* FULLSCREEN IMAGE PREVIEW */
+
+$("mainImage").addEventListener("click", () => {
+
+    if (!loaded) return;
+
+    $("zoomImage").src = $("mainImage").src;
+    $("zoomImage").alt = $("mainImage").alt;
+
+    $("zoom").showModal();
+
+});
+
+$("closeZoom").addEventListener("click", () => {
+    $("zoom").close();
+});
+
+$("zoom").addEventListener("click", event => {
+
+    if (event.target === $("zoom")) {
+        $("zoom").close();
+    }
+
+});
+
+/* KEYBOARD GALLERY CONTROLS */
+
+document.querySelector(".gallery").addEventListener("keydown", event => {
+
+    if (
+        event.key === "ArrowLeft"
+        || event.key === "ArrowRight"
+    ) {
+
+        event.preventDefault();
+
+        showSlide(
+            current + (event.key === "ArrowRight" ? 1 : -1)
+        );
+
+    }
+
+});
+
+/* COPY EMAIL */
+
+$("copy").addEventListener("click", async () => {
+
+    try {
+
+        if (!navigator.clipboard) {
+            throw new Error("Clipboard unavailable");
+        }
+
+        await navigator.clipboard.writeText(
+            "cydesartofficial@gmail.com"
+        );
+
+        $("copy").textContent = tr("copied");
+        $("copyStatus").textContent = tr("copied");
+
+    } catch (error) {
+
+        $("copy").textContent = tr("copyFailed");
+        $("copyStatus").textContent = tr("copyFailed");
+
+    }
+
+});
+
+/* INITIALIZE */
+
+showSlide(0);
+
+</script>
+
+</body>
+</html>
